@@ -1,0 +1,6 @@
+int used = 42;
+int unused = 999;
+if (0) {
+    print(123);
+}
+print(used);

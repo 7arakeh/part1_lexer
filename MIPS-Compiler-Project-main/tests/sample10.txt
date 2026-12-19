@@ -1,0 +1,4 @@
+int x = 5;
+int m1 = x * 8;
+int m2 = 4 * x;
+print(m1 + m2);
